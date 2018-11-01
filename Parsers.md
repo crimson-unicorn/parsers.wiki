@@ -9,4 +9,4 @@ We provide three [datasets](https://github.com/crimson-unicorn/core/wiki/Dataset
 
 If you actually pay attention, you will see that we make sure we parse each training and testing dataset separately so that when you simply want to parse a subset of data, you can always cherry-pick.
 
-Had enough of our datasets? Use your own and create a parse following a simple [guide](Guidance). 
+Had enough of our datasets? Use your own and create a parser following a simple [guide](Guidance). 
